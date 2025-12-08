@@ -149,4 +149,15 @@ form {
   .name-fields {
     flex-direction: column;
   }
+  .form-section p {
+    font-size: 0.6rem;
+    margin-top: 10px;
+  }
+  .hint-text {
+    margin: 0 !important;
+  }
+  .action-buttons {
+    margin: 0;
+    flex-direction: column;
+  }
 }

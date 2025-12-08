@@ -154,4 +154,28 @@ form {
   .name-fields {
     flex-direction: column;
   }
+
+  form {
+    gap: 9px;
+  }
+  .input-group {
+    padding: 0px 6px;
+    height: 35px;
+  }
+  .label-text {
+    font-size: 0.7rem;
+    margin-bottom: 2px;
+  }
+  .input-icon,
+  .toggle-password {
+    font-size: 0.6rem;
+  }
+  .input-group input {
+    font-size: 0.8em;
+    width: 100%;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
 }

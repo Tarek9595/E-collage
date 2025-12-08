@@ -124,4 +124,8 @@
     top: 10px;
     left: 30px;
   }
+
+  .form-actions {
+    flex-direction: column;
+  }
 }

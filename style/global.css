@@ -270,4 +270,13 @@ h1 {
     border-radius: 0;
     height: fit-content;
   }
+  .login-form-container h2,
+  .form-section h2,
+  .social-btn {
+    font-size: 1rem;
+  }
+  .forgot-password {
+    width: 100%;
+    text-align: center !important;
+  }
 }
