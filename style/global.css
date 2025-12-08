@@ -186,7 +186,7 @@ h1 {
 
 .logo {
   font-size: 2.5rem;
-  font-weight: bold;
+  font-weight: 500;
   margin-bottom: 5px;
   color: var(--primary-color);
   font-family: var(--volkhov-font);
